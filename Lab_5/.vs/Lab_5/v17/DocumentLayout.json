@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\t23ty\\Desktop\\\u041B\u0430\u0431\u0430 5\\Lab_5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F3DBBE71-9D02-4197-87D1-04D17EFCDF9D}|..\\TestProject\\TestProject.csproj|c:\\users\\t23ty\\desktop\\\u043B\u0430\u0431\u0430 5\\testproject\\filmtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EE539C7-3E22-4D29-A2E6-B6F185214D7C}|Lab_5.csproj|c:\\users\\t23ty\\desktop\\\u043B\u0430\u0431\u0430 5\\lab_5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EE539C7-3E22-4D29-A2E6-B6F185214D7C}|Lab_5.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EE539C7-3E22-4D29-A2E6-B6F185214D7C}|Lab_5.csproj|c:\\users\\t23ty\\desktop\\\u043B\u0430\u0431\u0430 5\\lab_5\\filmgenre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EE539C7-3E22-4D29-A2E6-B6F185214D7C}|Lab_5.csproj|solutionrelative:filmgenre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EE539C7-3E22-4D29-A2E6-B6F185214D7C}|Lab_5.csproj|c:\\users\\t23ty\\desktop\\\u043B\u0430\u0431\u0430 5\\lab_5\\film.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EE539C7-3E22-4D29-A2E6-B6F185214D7C}|Lab_5.csproj|solutionrelative:film.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 331,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FilmTest.cs",
+              "DocumentMoniker": "C:\\Users\\t23ty\\Desktop\\\u041B\u0430\u0431\u0430 5\\TestProject\\FilmTest.cs",
+              "RelativeDocumentMoniker": "..\\TestProject\\FilmTest.cs",
+              "ToolTip": "C:\\Users\\t23ty\\Desktop\\\u041B\u0430\u0431\u0430 5\\TestProject\\FilmTest.cs",
+              "RelativeToolTip": "..\\TestProject\\FilmTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:48:53.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Film.cs",
+              "DocumentMoniker": "C:\\Users\\t23ty\\Desktop\\\u041B\u0430\u0431\u0430 5\\Lab_5\\Film.cs",
+              "RelativeDocumentMoniker": "Film.cs",
+              "ToolTip": "C:\\Users\\t23ty\\Desktop\\\u041B\u0430\u0431\u0430 5\\Lab_5\\Film.cs",
+              "RelativeToolTip": "Film.cs",
+              "ViewState": "AgIAADIBAAAAAAAAAAA7wE8BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:47:50.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FilmGenre.cs",
+              "DocumentMoniker": "C:\\Users\\t23ty\\Desktop\\\u041B\u0430\u0431\u0430 5\\Lab_5\\FilmGenre.cs",
+              "RelativeDocumentMoniker": "FilmGenre.cs",
+              "ToolTip": "C:\\Users\\t23ty\\Desktop\\\u041B\u0430\u0431\u0430 5\\Lab_5\\FilmGenre.cs",
+              "RelativeToolTip": "FilmGenre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:47:39.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\t23ty\\Desktop\\\u041B\u0430\u0431\u0430 5\\Lab_5\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\t23ty\\Desktop\\\u041B\u0430\u0431\u0430 5\\Lab_5\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAP0CAAAAAAAAAAAYwCEDAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:47:10.209Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 69,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
